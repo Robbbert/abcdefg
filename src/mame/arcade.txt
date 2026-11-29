@@ -1078,7 +1078,6 @@ igs/goldstar.cpp
 -cb3f
 -cmast92
 -cmast92a
--cmtetrisb
 -cmtetriskr
 -cutylinea
 -cutylineb
@@ -2121,7 +2120,7 @@ misc/gunpey.cpp
 
 //misc/hazelgr.cpp          // fruit, no screen
 
-//misc/hideseek.cpp          // black screen
+//misc/hideseek.cpp          // W:inputs
 
 misc/highvdeo.cpp          // poker
 -magicbom

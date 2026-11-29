@@ -118,7 +118,6 @@ atari/atarig1.cpp
 atari/atarig42.cpp
 
 atari/atarigt.cpp
--tmek20                  // W:MT08741
 
 atari/atarigx2.cpp
 
@@ -313,6 +312,7 @@ atari/xybots.cpp
 
 atlus/cave.cpp
 -cellage
+-hotdogstbl
 
 atlus/ohmygod.cpp
 
@@ -742,27 +742,10 @@ dooyong/dooyong.cpp
 dooyong/gundealr.cpp
 
 dyna/dyna_cpu91a.cpp
--bsbonanza               // black screen
--bsbonanza10             // black screen
--cb4
--cb4a
--cb5
--cb5_11
--cb5_13
--crzybell
--dynastye
--dynastye12
--mystjb
--ndongmul2
--nmondop
--pdouble8                  // badgfx on reels
--scherrym
--scherrym12
--scherrymp
--scherrymp10u
--tripjack
--tripjack07
--tripjack11
+-nmondop                  // badgfx on reels
+-pdouble8                 // badgfx on reels
+-scherrym                 // badgfx
+-scherrym12               // badgfx
 
 //dyna/dyna_d0404.cpp         // black screen
 
@@ -925,7 +908,7 @@ fuuki/fuukifg2.cpp
 
 fuuki/fuukifg3.cpp
 
-//gaelco/atvtrack.cpp          // black screen
+gaelco/atvtrack.cpp
 
 gaelco/bigkarnk_ms.cpp
 
@@ -976,10 +959,8 @@ gaelco/rollext.cpp               // wait a while
 //gaelco/scalextric.cpp        // no screen, mech
 
 gaelco/splash.cpp
--rebus
--ringball
 
-gaelco/splash_ms.cpp          // adult
+gaelco/splash_ms.cpp
 
 //gaelco/sralslot.cpp          // no screen, mech
 
@@ -1097,12 +1078,6 @@ igs/goldstar.cpp
 -cb3f
 -cmast92
 -cmast92a
--cmast99
--cmast99b
--cmast99c
--cmast99d
--cmast99hc
--cmtetrisb
 -cmtetriskr
 -cutylinea
 -cutylineb
@@ -1130,14 +1105,7 @@ igs/goldstar.cpp
 -super9a
 -superdrg
 -tcl
--texas99
--texas99b
--texas99c
--texas99d
 -texas99e
--texas99hc
--top7
--top7a
 -war3cb
 
 igs/igs009.cpp
@@ -1216,7 +1184,7 @@ igs/pgm.cpp
 igs/pgm2.cpp
 -bubucar
 
-//igs/pgm3.cpp          // chd, mnw
+igs/pgm3.cpp
 
 igs/spoker.cpp
 -3super8
@@ -1635,6 +1603,8 @@ konami/plygonet.cpp
 
 konami/pooyan.cpp
 
+konami/ppstatn.cpp
+
 konami/qdrmfgp.cpp
 
 konami/quickpick5.cpp
@@ -1752,7 +1722,7 @@ merit/meritm.cpp
 
 //merit/meritsdx.cpp          // no screen
 
-merit/mgames.cpp          // poker
+merit/mgames.cpp
 
 merit/mtouchxl.cpp          // some chd untested
 -mtchxl5k
@@ -1796,17 +1766,15 @@ miltonbradley/vectrex.cpp
 -vectrex
 
 misc/39in1.cpp
--19in1
--48in1a
--48in1c
--48in1
--fruitwld
--fruitwlda
--jumanji
--jumanjia
--plutus
--pokrwild
--rodent
+-48in1a        // bad dump
+-48in1c        // hw err
+-48in1         // hw err
+-fruitwld      // coin err
+-fruitwlda     // fruitwld
+-jumanji       // black screen
+-jumanjia      // jumanji
+-plutus        // inputs
+-rodent        // inputs
 
 misc/3do.cpp
 -3do_fc1
@@ -1840,7 +1808,21 @@ misc/acefruit.cpp
 
 misc/alinvade.cpp
 
-//misc/amaticmg.cpp          // gambling, mnw
+misc/amaticmg.cpp
+-am_mg24
+-am_mg24a
+-am_mg3
+-am_mg31i
+-am_mg33i
+-am_mg34i
+-am_mg35i
+-am_mg3g
+-am_mg3ga
+-am_mg4sk
+-am_mg4v
+-am_mg5hu
+-fpoker
+-suprstar
 
 //misc/amerihok.cpp          // mech, works
 
@@ -1885,6 +1867,8 @@ misc/babysuprem.cpp
 //misc/bailey.cpp          // black screen
 
 misc/banpresto_bpsc68000.cpp
+
+misc/banpresto_tomy_h8s.cpp
 
 misc/beaminv.cpp
 
@@ -1955,7 +1939,7 @@ misc/coinmstr.cpp
 
 misc/coolpool.cpp
 
-//misc/corona.cpp               // W:inputs
+misc/corona.cpp
 
 //misc/cosmos_playc8f.cpp          // no screen
 
@@ -1968,7 +1952,6 @@ misc/coolpool.cpp
 //misc/crospuzl.cpp          // hang at start
 
 misc/crystal.cpp
--maldaiza
 
 misc/cubeqst.cpp
 
@@ -2077,8 +2060,6 @@ misc/galgame.cpp          // choose single player in dips
 misc/gameace.cpp
 -hotbody2
 
-//misc/gamebox.cpp            // fatal drc at start; nodrc much too slow
-
 //misc/gamemasters.cpp          // no screen
 
 //misc/gammagic.cpp          // chd, mnw
@@ -2106,13 +2087,9 @@ misc/gms.cpp
 
 //misc/goldngam.cpp          // poker, mnw
 
-misc/goldnpkr.cpp          // poker
--dash_a37
--dash_a37b
--dynchance
--dynchancf
--dynplus
+misc/goldnpkr.cpp
 -falcnwldc
+-goldpnew
 -lfhouse
 -lfhouseb
 -maxidpkr
@@ -2122,10 +2099,10 @@ misc/goldnpkr.cpp          // poker
 -olym65wc
 -pokerdub
 -unkdep                 // black screen, lfhouse nw
--wldwitchb              //bad dump
--wldwitche              //bad dump
--wtchjackh              //bad dumps
--wtchjackj              //W:bad gfx
+-wldwitchb              //W:goes crazy
+-wldwitche              //goes crazy
+-wtchjackh              //goes crazy
+-wtchjackj              //W:bad gfx on cards
 
 misc/good.cpp
 
@@ -2139,11 +2116,11 @@ misc/gunpey.cpp
 
 //misc/haiwei.cpp            // stop at splash screen
 
-//misc/hapyfish.cpp          // hangs mame
+//misc/hapyfish.cpp          // W:black screen,hangs mame
 
 //misc/hazelgr.cpp          // fruit, no screen
 
-//misc/hideseek.cpp          // black screen
+//misc/hideseek.cpp          // W:inputs
 
 misc/highvdeo.cpp          // poker
 -magicbom
@@ -2328,7 +2305,7 @@ misc/musclem.cpp
 
 misc/news.cpp
 
-//misc/nexus3d.cpp          // black screen
+misc/nexus3d.cpp
 
 //misc/nibble.cpp          // corrupt frozen screen
 
@@ -2472,9 +2449,9 @@ misc/spcforce.cpp
 
 //misc/spdamjes.cpp          // no screen
 
-//misc/spitfire.cpp         // black screen
+misc/spitfire.cpp
 
-misc/spool99.cpp          // poker
+misc/spool99.cpp
 
 misc/sshanghai.cpp
 
@@ -2541,6 +2518,7 @@ misc/timelimt.cpp
 
 misc/tjf_vr0.cpp
 -btlfront                    // inputs
+-ddzzcs
 
 //misc/tmspoker.cpp          // black screen
 
@@ -3008,7 +2986,7 @@ pacman/schick.cpp
 
 //pc/champ2.cpp            // hang on boot screen
 
-//pc/cmltgame.cpp           // need chd
+//pc/cmltgame.cpp           // no screen
 
 //pc/dawg.cpp              // black screen
 
@@ -3960,8 +3938,6 @@ sigma/sigmab98.cpp
 
 sigma/spiders.cpp
 
-//skeleton/banpresto_tomy_h8s.cpp // black screen
-
 //skeleton/biorhythm.cpp          // no screen
 
 //skeleton/biorhythm_fp.cpp       // no screen
@@ -3997,6 +3973,8 @@ skeleton/carnival37.cpp
 //skeleton/flashgun.cpp           // no screen
 
 //skeleton/flashvga2.cpp          // black screen
+
+//skeleton/futsala.cpp            // no screen
 
 //skeleton/ganbaremo.cpp          // no screen
 
@@ -4080,7 +4058,7 @@ snk/munchmo.cpp
 
 //snk/neocrnvl.cpp            // no screen
 
-//snk/neoprint.cpp          // gets stuck on some screen
+//snk/neoprint.cpp          // mech
 
 snk/prehisle.cpp
 
@@ -4122,14 +4100,17 @@ subsino/subsino.cpp
 -trsoceana
 
 subsino/subsino2.cpp
+-bigboss                  //black screen
 -blushark
 -dongshiz                 //black screen
 -ntrecity                //bad gfx on reels
 -queenbee107u
+-queenbee124a
 -queenbeeb
 -queenbeei
 -queenbeesa
 -treacity202             //bad gfx,inputs
+-trsocean121s            // trsocean
 -xplan
 -xreel
 
@@ -4339,8 +4320,6 @@ taito/suprridr.cpp
 taito/taitoair.cpp         // no inputs ingame
 
 taito/taitojc.cpp
--dangcurv
--dangcurvj
 
 taito/taitopjc.cpp
 
@@ -4352,9 +4331,8 @@ taito/taitosj.cpp
 
 //taito/taitotz.cpp          // hangs while booting, some chd
 
-//taito/taitowlf.cpp
--p5txla                      // hang while booting
--pf2012                      // black screen
+taito/taitowlf.cpp
+-p5txla                      // disk boot failure
 
 taito/taito_b.cpp
 -realpunc                   // U:mech
@@ -4670,7 +4648,6 @@ williams/predators.cpp
 
 williams/seattle.cpp
 -carnevil1                // W:MT09440
--sfrushrkw
 -sfrushrkwo
 
 //williams/starrider.cpp          // no screen
