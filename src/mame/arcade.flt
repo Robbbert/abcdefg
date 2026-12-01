@@ -778,7 +778,6 @@ dynax/hnayayoi.cpp
 dynax/realbrk.cpp
 
 dynax/royalmah.cpp
--pongboo2
 -cafepara
 -cafedoll
 -cafedollg
@@ -794,6 +793,8 @@ dynax/royalmah.cpp
 -jansou
 -jansoua                  // W:jansou nw
 -janyoua
+-pongboo2
+-schange                  // need roms
 
 edevices/diverboy.cpp
 -tumblebed
