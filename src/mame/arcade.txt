@@ -450,6 +450,7 @@ bordun/skylncr.cpp
 -speedwaya
 -sstar97a
 -sstar97jb
+-sstr3in1        // inputs
 -superb2k
 -tigerslt
 -rolla
