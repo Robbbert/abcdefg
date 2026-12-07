@@ -2092,6 +2092,7 @@ misc/gms.cpp
 misc/goldnpkr.cpp
 -falcnwldc
 -goldpnew
+-jumboch2               // need roms
 -lfhouse
 -lfhouseb
 -maxidpkr
