@@ -795,7 +795,6 @@ dynax/royalmah.cpp
 -jansoua                  // W:jansou nw
 -janyoua
 -pongboo2
--schange                  // need roms
 
 edevices/diverboy.cpp
 -tumblebed
@@ -2092,7 +2091,7 @@ misc/gms.cpp
 misc/goldnpkr.cpp
 -falcnwldc
 -goldpnew
--jumboch2               // need roms
+-jumboch2
 -lfhouse
 -lfhouseb
 -maxidpkr
@@ -3386,7 +3385,7 @@ sega/megatech.cpp
 sega/model1.cpp
 //-netmerc          // somewhat playable, no sound, freezes in city stage
 
-sega/model2.cpp     // fvipers/b,fvipersa,scamp,sfight=nodrc only
+sega/model2.cpp
 -powsled
 -powsledm
 -powsledr
