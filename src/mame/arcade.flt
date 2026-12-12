@@ -78,7 +78,8 @@ amiga/cubo.cpp            // chd tested
 -odeontw
 -odeontw2
 
-//amiga/mquake.cpp          // not a game
+amiga/mquake.cpp
+-sentessd                 // W:not a game
 
 amiga/upscope.cpp
 
@@ -1074,7 +1075,6 @@ igs/dunhuang.cpp
 igs/goldstar.cpp
 -aladdin
 -aladdina
--amaztsk
 -aplan
 -cb3f
 -cmast92
@@ -1106,8 +1106,6 @@ igs/goldstar.cpp
 -super9a
 -superdrg
 -tcl
--texas99e
--war3cb
 
 igs/igs009.cpp
 
@@ -1841,7 +1839,6 @@ misc/amusco.cpp          // poker
 
 misc/amuzy.cpp
 -cbkids
--katori
 -zenponta
 
 //misc/anes.cpp          // black screen
@@ -1851,6 +1848,8 @@ misc/amuzy.cpp
 misc/artmagic.cpp
 -shtstar
 -westerns                // inputs
+
+//misc/asahi_z80.cpp     // W:coin jam
 
 //misc/astrafr.cpp          // fruit, no screen
 
@@ -2499,6 +2498,8 @@ misc/stuntair.cpp
 //misc/summit.cpp          // fruit, how to use?
 
 //misc/sumt8035.cpp          // no screen
+
+misc/syvg.cpp
 
 misc/tapatune.cpp
 -smartoss                    // no screen
@@ -4023,8 +4024,6 @@ skeleton/carnival37.cpp
 //skeleton/st25.cpp               // white screen
 
 //skeleton/sterz80.cpp            // black screen
-
-//skeleton/syvg.cpp               // black screen
 
 //skeleton/testlove.cpp           // no screen
 
