@@ -1486,6 +1486,7 @@ konami/konamim2.cpp
 //konami/kongs470.cpp          // no screen
 
 konami/konmedal.cpp
+-kungfukd                       // need roms
 
 //konami/konmedal020.cpp          // gets stuck while booting
 
@@ -2520,6 +2521,7 @@ misc/tickee.cpp
 misc/timelimt.cpp
 
 misc/tjf_vr0.cpp
+-baibianss
 -btlfront                    // inputs
 -ddzzcs
 
