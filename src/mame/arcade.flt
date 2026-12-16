@@ -2501,6 +2501,7 @@ misc/stuntair.cpp
 //misc/sumt8035.cpp          // no screen
 
 misc/syvg.cpp
+-szjl
 
 misc/tapatune.cpp
 -smartoss                    // no screen
@@ -4103,20 +4104,16 @@ subsino/subsino.cpp
 -trsoceana
 
 subsino/subsino2.cpp
--bigboss                  //black screen
--blushark
--dongshiz                 //black screen
+-blushark                // inputs
 -ntrecity                //bad gfx on reels
--queenbee107u
--queenbee124a
--queenbeeb
--queenbeei
--queenbeesa
+-queenbee107u            //badgfx
+-queenbeeb               //badgfx
+-queenbeei               //badgfx
+-queenbeesa              //badgfx
 -treacity202             //bad gfx,inputs
 -trsocean121s            // trsocean
 -trsocean206c            // trsocean
--xplan
--xreel
+-xplan                   // inputs
 
 //subsino/subsino_kr_h8.cpp       // black screen
 
