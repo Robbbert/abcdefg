@@ -1325,6 +1325,18 @@ end
 
 --------------------------------------------------
 --
+--@src/devices/video/mn89304.h,VIDEOS["MN89304"] = true
+--------------------------------------------------
+
+if VIDEOS["MN89304"] then
+	files {
+		MAME_DIR .. "src/devices/video/mn89304.cpp",
+		MAME_DIR .. "src/devices/video/mn89304.h",
+	}
+end
+
+--------------------------------------------------
+--
 --@src/devices/video/pc_vga_paradise.h,VIDEOS["PC_VGA_PARADISE"] = true
 --------------------------------------------------
 
@@ -1334,19 +1346,6 @@ if VIDEOS["PC_VGA_PARADISE"] then
 		MAME_DIR .. "src/devices/video/pc_vga_paradise.h",
 	}
 end
-
---------------------------------------------------
---
---@src/devices/video/pc_vga_video7.h,VIDEOS["PC_VGA_VIDEO7"] = true
---------------------------------------------------
-
-if VIDEOS["PC_VGA_VIDEO7"] then
-	files {
-		MAME_DIR .. "src/devices/video/pc_vga_video7.cpp",
-		MAME_DIR .. "src/devices/video/pc_vga_video7.h",
-	}
-end
-
 
 --------------------------------------------------
 --
@@ -1417,6 +1416,18 @@ if VIDEOS["PC_VGA_TSENG"] then
 	files {
 		MAME_DIR .. "src/devices/video/pc_vga_tseng.cpp",
 		MAME_DIR .. "src/devices/video/pc_vga_tseng.h",
+	}
+end
+
+--------------------------------------------------
+--
+--@src/devices/video/pc_vga_video7.h,VIDEOS["PC_VGA_VIDEO7"] = true
+--------------------------------------------------
+
+if VIDEOS["PC_VGA_VIDEO7"] then
+	files {
+		MAME_DIR .. "src/devices/video/pc_vga_video7.cpp",
+		MAME_DIR .. "src/devices/video/pc_vga_video7.h",
 	}
 end
 
