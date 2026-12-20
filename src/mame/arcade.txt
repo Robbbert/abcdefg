@@ -1486,7 +1486,6 @@ konami/konamim2.cpp
 //konami/kongs470.cpp          // no screen
 
 konami/konmedal.cpp
--kungfukd                       // need roms
 
 //konami/konmedal020.cpp          // gets stuck while booting
 
@@ -3991,8 +3990,6 @@ skeleton/carnival37.cpp
 //skeleton/hkcastle.cpp           // no screen
 
 //skeleton/hkfbingo.cpp           // no screen
-
-//skeleton/iam2.cpp               // black screen
 
 //skeleton/jinhuang6.cpp          // black screen
 
