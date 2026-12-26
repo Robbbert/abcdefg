@@ -129,7 +129,22 @@ atari/atarisy2.cpp
 
 atari/atarisy4.cpp
 
-//atari/atarittl.cpp          // no inputs or black screen
+atari/atarittl.cpp
+-antiairc
+-gtrak10
+-gtrak10a
+-gtrak20
+-indy800
+-jetfight
+-jetfighta
+-lemans
+-outlaw
+-qwakttl
+-sharkjaw
+-steeplec
+-stuntcyc
+-tank
+-tankii
 
 atari/atetris.cpp
 -atetrisb5
@@ -1100,7 +1115,6 @@ igs/goldstar.cpp
 -mtonic2
 -nfm
 -nfma
--rolling
 -roypok96c
 -super9
 -super9a
@@ -1943,7 +1957,8 @@ misc/corona.cpp
 
 //misc/cosmos_playc8f.cpp          // no screen
 
-//misc/cowtipping.cpp          // black screen
+misc/cowtipping.cpp
+-cowtippa                    // black screen
 
 //misc/crazybal.cpp          // black screen
 
@@ -2089,7 +2104,6 @@ misc/gms.cpp
 
 misc/goldnpkr.cpp
 -falcnwldc
--goldpnew
 -jumboch2
 -lfhouse
 -lfhouseb
@@ -2165,10 +2179,6 @@ misc/jackpool.cpp          // poker
 //misc/jackpot.cpp          // hang just after start
 
 //misc/jokrwild.cpp          // poker, no inputs
-
-misc/joystand.cpp
--x180
--x180ii
 
 misc/jubilee.cpp          // poker
 
@@ -2620,8 +2630,6 @@ misc/xtom3d.cpp          // takes minutes to start
 -pumpitup
 
 misc/xyonix.cpp
-
-//misc/yuvomz80.cpp          // no screen
 
 modelracing/dribling.cpp
 
@@ -4055,6 +4063,8 @@ snk/mechatt.cpp
 
 snk/miconkit.cpp
 
+snk/mjkyoush.cpp
+
 snk/munchmo.cpp
 
 //snk/neocrnvl.cpp            // no screen
@@ -4326,6 +4336,8 @@ taito/taitosj.cpp
 //taito/taitottl.cpp          // black screen
 
 //taito/taitotx.cpp          // chd, mnw
+
+//taito/taitotx2.cpp         // need roms
 
 //taito/taitotz.cpp          // hangs while booting, some chd
 
@@ -4705,6 +4717,15 @@ yunsung/paradise.cpp
 yunsung/yunsun16.cpp
 
 yunsung/yunsung8.cpp
+
+//yuvo/joystand.cpp
+-joystand                    // useless
+-x180                        // black screen
+-x180ii                      // black screen
+
+//yuvo/yuvomz80.cpp          // no screen
+
+//yuvo/yuvo_kl5c80.cpp       // no screen
 
 zaccaria/galaxia.cpp
 
