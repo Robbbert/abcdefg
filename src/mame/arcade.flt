@@ -1136,6 +1136,7 @@ igs/igs017.cpp
 igs/igspoker.cpp
 -cpoker210ks
 -stellecu
+-zuanshiw101is             // need roms
 
 //igs/igs_68k_023vid.cpp     // no inputs
 
@@ -1205,6 +1206,7 @@ igs/spoker.cpp
 -jinhuang2
 -jinhulu2
 -jinhulu2100gi
+-jinhulu2100gia         // jinhulu2
 -jinhulu2101is
 -jinhulu2120gi
 -xjinhuang
@@ -3715,6 +3717,7 @@ sega/stv.cpp
 -nclubv2
 -nclubv3
 -nclubv4
+-pclubpar
 -prc28su
 -prc29au
 -prc297wi
