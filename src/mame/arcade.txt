@@ -2612,7 +2612,7 @@ misc/xtom3d.cpp          // takes minutes to start
 -pumpipx3
 -pumpipx3a
 -pumpipx3b
--pumpit1                // parent pumpitup nw
+-pumpit1                // pumpitup; MT9592
 -pumpit2
 -pumpit2a
 -pumpit3
@@ -4112,6 +4112,7 @@ subsino/subsino.cpp
 -sevenlnd
 -trsocean
 -trsoceana
+-wtrnympha              // need roms
 
 subsino/subsino2.cpp
 -blushark                // inputs
