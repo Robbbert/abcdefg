@@ -1136,7 +1136,7 @@ igs/igs017.cpp
 igs/igspoker.cpp
 -cpoker210ks
 -stellecu
--zuanshiw101is             // need roms
+-zuanshiw101is
 
 //igs/igs_68k_023vid.cpp     // no inputs
 
@@ -4112,7 +4112,6 @@ subsino/subsino.cpp
 -sevenlnd
 -trsocean
 -trsoceana
--wtrnympha              // need roms
 
 subsino/subsino2.cpp
 -blushark                // inputs
@@ -4341,7 +4340,7 @@ taito/taitosj.cpp
 
 //taito/taitotx.cpp          // chd, mnw
 
-//taito/taitotx2.cpp         // need roms
+//taito/taitotx2.cpp         // no screen
 
 //taito/taitotz.cpp          // hangs while booting, some chd
 
